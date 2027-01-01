@@ -18,8 +18,10 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Set up Gradle
+      - name: Set up Gradle 9.2
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2'
 
       - name: Build mod
         run: gradle build --no-daemon
@@ -30,4 +32,3 @@ jobs:
           name: warden-crystal-fabric-1.21.11
           path: build/libs/*.jar
           if-no-files-found: error
-          
