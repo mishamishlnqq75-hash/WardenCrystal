@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "warden_crystal",
+  "version": "${version}",
+  "name": "Warden Crystal",
+  "description": "A harmless decorative artifact that releases a blue Warden-inspired particle beam.",
+  "authors": ["ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.example.wardencrystal.WardenCrystalMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
